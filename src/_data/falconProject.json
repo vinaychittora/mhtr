@@ -3,7 +3,7 @@
   "repoUrl": "https://github.com/vinaychittora/FALCON",
   "supportUrl": "https://buymeacoffee.com/caneandcamera",
   "pricesChecked": "14 November 2026",
-  "release": { "version": "2.1", "tag": "v2.1", "date": "14 December 2026", "tests": "about 1,300" },
+  "release": { "version": "2.1", "tag": "v2.1", "date": "14 December 2026", "tests": "more than 1,000" },
   "fund": {
     "updated": "14 December 2026",
     "received": "About ₹19,100",
@@ -111,7 +111,8 @@
     { "state": "Done", "name": "Recordings that cover the whole visit", "text": "On 14 November a Bluethroat bathed at the bowl and its clip stopped after 10 seconds. Since that day each stay at the water is one recording, with the microphones' sound on it.", "short": "" },
     { "state": "Done", "name": "Checked visits posted to iNaturalist", "text": "A confirmed visit can be posted with its photographs, the weather and an obscured location. The first two posts went out on 16 November.", "short": "" },
     { "state": "Done", "name": "Build 2: a new camera and microphone on one cable", "text": "An 8-megapixel weatherproof network camera with its own infrared light replaces the webcam, and a USB microphone replaces the one on the Pi. Both were bought with the support received and went out on the same single cable on 10 December 2026.", "short": "" },
-    { "state": "Done", "name": "Versions 2.0 and 2.1 of the code", "text": "Version 2.0 brought whole-visit recordings, the simpler review page and the posting to iNaturalist into the public repository. Version 2.1 is Build 2, with a change log.", "short": "" },
+    { "state": "Done", "name": "Version 2.0 of the code", "text": "Version 2.0 brought whole-visit recordings, the simpler review page and the posting to iNaturalist into the public repository.", "short": "" },
+    { "state": "In progress", "name": "Version 2.1 of the code", "text": "Build 2 and everything in the update above. Being released now.", "short": "Build 2 and everything in the update above. Being released now." },
     { "state": "In progress", "name": "First results from Build 2", "text": "The new camera and microphone need a few weeks in the yard before their figures can stand beside Build 1's.", "short": "The new camera and microphone need a few weeks in the yard before their figures can stand beside Build 1's." },
     { "state": "In progress", "name": "A view-only page for friends", "text": "Invited friends see the live picture, the visit log and recordings, but no settings and no people. It is built for the home network. Access from outside the home network comes next.", "short": "Built, and so far only on the home network." },
     { "state": "Needs support", "name": "Printed parts instead of hand-made ones", "text": "A hood, a shaded holder for the weather sensor, a cradle for the rain plate and a post mount that other people can print and copy. This is what the 3D printer is for.", "short": "" },
