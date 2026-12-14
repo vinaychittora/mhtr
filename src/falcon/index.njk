@@ -100,7 +100,7 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
 <section class="section" id="update" aria-labelledby="update-title">
   <div class="section-heading">
     <p class="eyebrow">Update · {{ f.release.date }}</p>
-    <h2 id="update-title">Build 2 is in the yard, and version {{ f.release.version }} of the code is on its way</h2>
+    <h2 id="update-title">Build 2 is in the yard, and the code is at version {{ f.release.version }}</h2>
     <p>
       What changed after the results below were written. Those are still Build 1's: the new camera and
       microphone went out on 10 December, too recently for figures of their own.
@@ -141,8 +141,9 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
     </div>
   </div>
   <p class="falcon-note falcon-note--after">
-    All of this is in version {{ f.release.version }} of the code, which is being released now. A link to
-    its change log follows here.
+    All of this is in version {{ f.release.version }} of the code. The
+    <a href="{{ f.repoUrl }}/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">change log</a>
+    lists every change.
   </p>
 </section>
 
@@ -624,12 +625,13 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
     <div>
       <ul class="falcon-list">
         <li>Everything written for FALCON is in one public repository: the node service, the application that runs the models, the dashboard and {{ f.release.tests }} automated tests.</li>
-        <li>Two releases so far. Version 1.0 is Build 1. Version 2.0 brought whole-visit recordings, the new review page and the posting to iNaturalist. Version {{ f.release.version }}, which is Build 2 with everything in <a href="#update">the update above</a>, is being released now.</li>
+        <li>Three releases so far. Version 1.0 is Build 1. Version 2.0 brought whole-visit recordings, the new review page and the posting to iNaturalist. Version {{ f.release.version }}, of {{ f.release.date }}, is Build 2 with everything in <a href="#update">the update above</a>. The <a href="{{ f.repoUrl }}/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">change log</a> lists each change.</li>
         <li>Free software under the GNU AGPL, version 3. If you pass on a changed version, or run one for other people, you share your changes under the same licence, keep the author credit and give your version its own name.</li>
         <li>The models are downloaded, and each keeps its own licence. The BirdNET model is for non-commercial use only, so anyone thinking of selling a device has to replace it or license it.</li>
       </ul>
       <div class="hero-actions">
         <a class="button-link" href="{{ f.repoUrl }}" target="_blank" rel="noopener noreferrer">FALCON on GitHub</a>
+        <a class="button-link button-link-secondary" href="{{ f.repoUrl }}/tree/{{ f.release.tag }}" target="_blank" rel="noopener noreferrer">Version {{ f.release.version }}</a>
         <a class="button-link button-link-secondary" href="{{ f.repoUrl }}/tree/v1.0" target="_blank" rel="noopener noreferrer">Build 1 (v1.0)</a>
       </div>
     </div>
