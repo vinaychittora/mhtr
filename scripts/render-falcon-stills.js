@@ -36,8 +36,8 @@ const variants = {
   tall: { viewport: { width: 600, height: 1100 }, stage: { width: 600, height: 750 }, sizes: [1200, 720] },
 };
 // Two extra poses that are not tabs on the page.
-const heroPose = { t: [4, 44, 6], th: -0.5, ph: 1.3, d: 930 };
-const socialPose = { t: [2, 46, 6], th: 0.55, ph: 1.3, d: 900 };
+const heroPose = { t: [8, 12, 30], th: -0.5, ph: 1.3, d: 1180 };
+const socialPose = { t: [8, 14, 30], th: 0.55, ph: 1.3, d: 1150 };
 
 const types = { ".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".webp": "image/webp", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml", ".json": "application/json", ".ico": "image/x-icon" };
 
