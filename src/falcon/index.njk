@@ -1,22 +1,22 @@
 ---
 layout: base.njk
 title: "FALCON Field Node: Open-Source Wildlife Sensor Prototype | MHTR.in Projects"
-description: "FALCON is an open-source prototype that watches one garden water bowl with a camera, microphones and weather sensors. How it is built, a 3D model, eighteen days of results from Kota and what the next build needs."
+description: "FALCON is an open-source prototype that watches one garden water bowl with a camera, a microphone and weather sensors. How it is built, a 3D model, results from Kota, what Build 2 changed and what comes next."
 keywords: "FALCON field node, open source wildlife monitoring, camera trap with sound and weather, Raspberry Pi wildlife camera, MegaDetector, BioCLIP, BirdNET, Camtrap DP, backyard wildlife Kota, Vinay Chittora"
 og_title: "FALCON Field Node: an open-source wildlife sensor prototype"
-og_description: "A box on a post that watches one water bowl with a camera, microphones and weather sensors. Built at home in Kota, open source, and honest about what it cannot do yet."
+og_description: "A box on a post that watches one water bowl with a camera, a microphone and weather sensors. Built at home in Kota, open source, and honest about what it cannot do yet."
 og_image: "https://mhtr.in/assets/imgs/falcon/falcon-node-social.jpg?v=20261124a"
 og_image_alt: "3D drawing of the FALCON field node: an upright grey box on a post, with the FALCON mark on its lid, a black camera hood and a copper rain plate."
 og_image_width: 1200
 og_image_height: 630
 activeSection: projects
 body_class: falcon-page
-page_css: /assets/css/falcon-project.css?v=20261126a
+page_css: /assets/css/falcon-project.css?v=20261214a
 breadcrumb_label: "FALCON Field Node"
 author: Vinay Chittora
 authorUrl: https://www.caneandcamera.com/
 publishedTime: "2026-11-14T00:00:00+05:30"
-modifiedTime: "2026-11-26T00:00:00+05:30"
+modifiedTime: "2026-12-14T00:00:00+05:30"
 ---
 
 {% set f = falconProject %}
@@ -33,13 +33,13 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <p class="falcon-hero__name">FALCON <span>· Field Acoustic, Lens &amp; Climate Observation Node</span></p>
     <h1 id="falcon-title">A field node that watches, listens and measures one small place</h1>
     <p class="lede">
-      A box on a post beside a garden water bowl, with a camera, microphones and weather sensors. A computer
+      A box on a post beside a garden water bowl, with a camera, a microphone and weather sensors. A computer
       indoors suggests a name for each animal it sees and each bird it hears, and a person checks every one.
       It is a working prototype, built at home in Kota, and the code is open source.
     </p>
     <div class="badge-row" aria-label="Project status">
       <span class="badge">Working prototype, not for sale</span>
-      <span class="badge">Built 27 Oct to 10 Nov 2026</span>
+      <span class="badge">Build 2 since 10 Dec 2026</span>
       <span class="badge">Kota, Rajasthan</span>
       <span class="badge">Open source</span>
     </div>
@@ -51,7 +51,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
   </div>
   <figure class="falcon-hero__figure">
     <img src="{{ img }}/falcon-node-hero-1000.webp?v={{ v }}" srcset="{{ img }}/falcon-node-hero-600.webp?v={{ v }} 600w, {{ img }}/falcon-node-hero-1000.webp?v={{ v }} 1000w" sizes="(max-width: 900px) 92vw, 420px" width="1000" height="1250" alt="3D drawing of the FALCON node: an upright grey junction box on a post with the FALCON mark on its lid, a black camera hood low on the lid and a copper rain plate on the hood." fetchpriority="high" decoding="async">
-    <figcaption>Build 1, the node that stands in the yard. A simplified 3D drawing, not a photograph.</figcaption>
+    <figcaption>Build 1, which stood in the yard until 10 December 2026. A simplified 3D drawing, not a photograph.</figcaption>
   </figure>
 </section>
 
@@ -78,12 +78,12 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <article class="falcon-sense">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12Z"/><circle cx="12" cy="12" r="3"/></svg>
       <h3><span>Lens</span>It sees what comes to the water</h3>
-      <p>A camera with infrared lights watches the bowl day and night, and software suggests a name for each animal.</p>
+      <p>A camera with infrared light watches the bowl day and night, and software suggests a name for each animal.</p>
     </article>
     <article class="falcon-sense">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 10v4M8 6.5v11M12 3.5v17M16 7.5v9M20 10.5v3"/></svg>
       <h3><span>Acoustic</span>It hears what never comes into view</h3>
-      <p>Microphones listen all the time and bird calls are named, so a bird that only sings is still logged.</p>
+      <p>A microphone listens all the time and bird calls are named, so a bird that only sings is still logged.</p>
     </article>
     <article class="falcon-sense">
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13.8V5a2 2 0 1 1 4 0v8.8a4 4 0 1 1-4 0Z"/><path d="M12 9v7"/></svg>
@@ -94,6 +94,56 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
   <p class="falcon-note falcon-note--after" id="how">
     One Ethernet cable runs out to the yard. The box captures and streams, and all the AI runs on a computer
     indoors.
+  </p>
+</section>
+
+<section class="section" id="update" aria-labelledby="update-title">
+  <div class="section-heading">
+    <p class="eyebrow">Update · {{ f.release.date }}</p>
+    <h2 id="update-title">Build 2 is in the yard, and the code is at version {{ f.release.version }}</h2>
+    <p>
+      What changed after the results below were written. Those are still Build 1's: the new camera and
+      microphone went out on 10 December, too recently for figures of their own.
+    </p>
+  </div>
+  <div class="falcon-plan falcon-news">
+    <div class="falcon-plan__group">
+      <h3>A new camera and microphone</h3>
+      <ul class="falcon-list">
+        <li>A weatherproof 4K network camera with its own infrared light replaces the webcam, and a USB microphone the one on the board. The first support money paid for both.</li>
+        <li>Still one cable to the yard. FALCON looks for animals only in the area I marked around the bowl.</li>
+        <li>In the range where birds call, the background noise is about 12 dB lower than before.</li>
+      </ul>
+    </div>
+    <div class="falcon-plan__group">
+      <h3>A simpler dashboard</h3>
+      <ul class="falcon-list">
+        <li><b>Live:</b> the weather in one bar, and a dot on the picture that turns yellow for a warning and red when the picture stops.</li>
+        <li><b>Summary:</b> each green number opens Review with exactly those records.</li>
+        <li><b>Review:</b> a sound shows as Original, Clean or Improved, with a line at the playing position.</li>
+      </ul>
+    </div>
+    <div class="falcon-plan__group">
+      <h3>Posting to iNaturalist</h3>
+      <ul class="falcon-list">
+        <li>Before a post I can improve the sound and the pictures. The preview is exactly what gets posted, and the stored recording is not changed.</li>
+        <li>Recordings stay complete on my computer. In a post, detected speech is silenced, or voices are turned down as far as I set.</li>
+        <li>Each post asks the iNaturalist community to confirm or correct the name.</li>
+      </ul>
+    </div>
+    <div class="falcon-plan__group">
+      <h3>What FALCON keeps</h3>
+      <ul class="falcon-list">
+        <li>Confirmed and corrected records stay for good. What I discard goes within a day, what I have not touched after seven days.</li>
+        <li>Uncertain sound is no longer saved, and at night neither is a picture visit that stays below a score of 0.50.</li>
+        <li><b>The cost:</b> a faint call or a real small animal at night can be lost. The new camera raised too many false visits at night: weak finds that were no animal, such as a dark bush at dusk.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="falcon-note falcon-note--after">
+    All of this is in version {{ f.release.version }} of the code. The
+    <a href="{{ f.repoUrl }}/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">change log</a>
+    lists every change.
   </p>
 </section>
 
@@ -269,7 +319,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
       <li><b>Capturing is automatic.</b> FALCON recorded every one of the {{ r.rates.camera.realText }} verified camera visits and {{ r.rates.sound.realText }} verified sound records by itself, each with its recording and the weather at that moment.</li>
       <li><b>By sound, the names hold.</b> When BirdNET heard a real bird, its name was right for {{ r.rates.sound.rightText }} of the {{ r.rates.sound.realText }} records ({{ r.rates.sound.percent }} %). Street and household noise is still sometimes named as a bird, so every record gets a check.</li>
       <li><b>From the picture, the names are the weak point.</b> With this webcam the suggested name was often wrong, and I named most visits myself from the recordings. The picture is poor in low light, pink on many mornings and off in colour: a Bluethroat's throat did not look blue. I put this down to the camera, not to the AI models.</li>
-      <li><b>What is being done.</b> This is why the first support money went into a better camera and microphone for Build 2.</li>
+      <li><b>What was done.</b> The first support money went into a better camera and microphone. They are Build 2, in the yard since 10 December and described in <a href="#update">the update above</a>.</li>
     </ul>
     <ul class="falcon-gallery falcon-gallery--problems">
       {% for p in f.problemFrames %}
@@ -299,7 +349,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <div>
       <h3 class="falcon-subhead">Known limits</h3>
       <ul class="falcon-list">
-        <li>Night vision reaches about a metre, and insects in it cannot be named.</li>
+        <li>At night the camera still raises false visits from scenery in poor light. Weak night pictures are not saved, so a real small animal can be lost with them.</li>
         <li>A name counts only after a person has checked it, and reviewing is the slowest part.</li>
         <li>It needs a PC with an NVIDIA graphics card indoors.</li>
         <li>The box is drilled by hand and has not been through a monsoon or a summer.</li>
@@ -320,8 +370,10 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <p class="eyebrow">The node, part by part</p>
     <h2 id="node-title">A junction box, a hood and one cable</h2>
     <p>
-      Five views of Build 1 with its parts numbered. It is a simplified drawing made from photographs of the
-      real node, not a CAD file, and positions inside the box are approximate.
+      Five views of Build 1, built from 27 October to 10 November 2026, with its parts numbered. It is a
+      simplified drawing made from photographs of the real node, not a CAD file, and positions inside the box
+      are approximate. Build 2 is not drawn yet: it keeps the same computer, weather sensor and rain plate,
+      with the new camera and microphone.
     </p>
   </div>
 
@@ -366,8 +418,8 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <p class="eyebrow">Parts and AI models</p>
     <h2 id="hardware-title">Off-the-shelf parts and open models</h2>
     <p>
-      Every part of Build 1 can be bought. The box was drilled by hand, and that shell is the part to
-      replace first.
+      Every part can be bought. The box was drilled by hand, and that shell is the part to replace
+      first.
     </p>
   </div>
   <div class="falcon-two falcon-two--even">
@@ -380,12 +432,19 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
       </dl>
     </div>
     <div>
+      <h3>Changed in Build 2</h3>
+      <dl class="falcon-licences falcon-parts falcon-parts--changed">
+        {% for row in f.hardware2 %}
+        <div><dt>{{ row.part }}</dt><dd>{{ row.short }}</dd></div>
+        {% endfor %}
+      </dl>
       <h3>AI models</h3>
       <ul class="falcon-list">
         <li><b>MegaDetector V6</b> finds animals, people and vehicles in the picture.</li>
         <li><b>BioCLIP 2.5</b> suggests the species, from the 1,384 recorded in Rajasthan on iNaturalist.</li>
-        <li><b>BirdNET V2.4</b> names bird calls, and only birds recorded in Rajasthan. Any other call is kept as an unidentified sound for me to check.</li>
-        <li>All three run on the computer at home. Nothing is sent to a cloud service, and my corrections do not retrain the models.</li>
+        <li><b>BirdNET V2.4</b> names bird calls, and only birds recorded in Rajasthan. A call of any other bird is no longer saved.</li>
+        <li><b>Silero VAD 6.3</b> looks for human speech in a sound before it leaves the computer.</li>
+        <li>All of these run on the computer at home. Nothing is sent to a cloud service, and my corrections do not retrain the models.</li>
       </ul>
     </div>
   </div>
@@ -396,7 +455,8 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <p class="eyebrow">The interface</p>
     <h2 id="interface-title">Live for watching, Review for checking</h2>
     <p>
-      Screenshots of the real dashboard, taken on 24 November 2026. Tap or click one to open it at full size.
+      Screenshots of the real dashboard, taken on 24 November 2026, before the changes in
+      <a href="#update">the update above</a>. Tap or click one to open it at full size.
     </p>
   </div>
   <div class="falcon-shots falcon-shots--grid">
@@ -428,7 +488,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
       <h3>How it decides</h3>
       <ul class="falcon-list">
         <li><b>Likely.</b> Several frames over about two seconds agree on one species. Only these appear on the Live page.</li>
-        <li><b>Probable or possible.</b> Look-alikes and faint guesses wait on the Review page and are never announced.</li>
+        <li><b>Probable or possible.</b> Look-alikes and faint guesses wait on the Review page and are never announced. Uncertain sound and weak night pictures are not saved at all.</li>
         <li><b>Confirmed.</b> Only a person can confirm a record, after watching or listening to it.</li>
         <li>The number beside a name is a similarity score, not a probability.</li>
       </ul>
@@ -475,7 +535,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
       <p class="eyebrow">Support the next build</p>
       <h2 id="support-title">Two pieces of equipment would move this forward</h2>
       <p>
-        Build 1 leans on a desktop PC and a shell made by hand. Two purchases would turn it into something
+        FALCON still leans on a desktop PC and a shell made by hand. Two purchases would turn it into something
         other people can copy. Prices are from Indian sellers on {{ f.pricesChecked }}.
       </p>
     </div>
@@ -564,13 +624,14 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
   <div class="falcon-two">
     <div>
       <ul class="falcon-list">
-        <li>Everything written for FALCON is in one public repository: the node service, the application that runs the models, the dashboard and about 700 automated tests.</li>
-        <li>Build 1 is tagged v1.0. The work done since then follows as the next release when its testing at home is finished.</li>
+        <li>Everything written for FALCON is in one public repository: the node service, the application that runs the models, the dashboard and {{ f.release.tests }} automated tests.</li>
+        <li>Three releases so far. Version 1.0 is Build 1. Version 2.0 brought whole-visit recordings, the new review page and the posting to iNaturalist. Version {{ f.release.version }}, of {{ f.release.date }}, is Build 2 with everything in <a href="#update">the update above</a>. The <a href="{{ f.repoUrl }}/blob/main/CHANGELOG.md" target="_blank" rel="noopener noreferrer">change log</a> lists each change.</li>
         <li>Free software under the GNU AGPL, version 3. If you pass on a changed version, or run one for other people, you share your changes under the same licence, keep the author credit and give your version its own name.</li>
         <li>The models are downloaded, and each keeps its own licence. The BirdNET model is for non-commercial use only, so anyone thinking of selling a device has to replace it or license it.</li>
       </ul>
       <div class="hero-actions">
         <a class="button-link" href="{{ f.repoUrl }}" target="_blank" rel="noopener noreferrer">FALCON on GitHub</a>
+        <a class="button-link button-link-secondary" href="{{ f.repoUrl }}/tree/{{ f.release.tag }}" target="_blank" rel="noopener noreferrer">Version {{ f.release.version }}</a>
         <a class="button-link button-link-secondary" href="{{ f.repoUrl }}/tree/v1.0" target="_blank" rel="noopener noreferrer">Build 1 (v1.0)</a>
       </div>
     </div>
@@ -579,6 +640,7 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
       <div><dt>MegaDetector V6</dt><dd>MIT variant, through PyTorchWildlife.</dd></div>
       <div><dt>BioCLIP 2.5</dt><dd>MIT.</dd></div>
       <div><dt>BirdNET V2.4</dt><dd>Code MIT; model CC BY-NC-SA 4.0, which means non-commercial use only.</dd></div>
+      <div><dt>Silero VAD 6.3</dt><dd>MIT.</dd></div>
     </dl>
   </div>
 </section>
@@ -589,7 +651,9 @@ modifiedTime: "2026-11-26T00:00:00+05:30"
     <h2 id="care-title">It watches wildlife, not people</h2>
   </div>
   <ul class="falcon-list">
-    <li>People are never saved as observations. By default a person in the picture is covered with a grey box, and human voices are silenced in saved sound. These filters can miss, so anyone who hosts a node should still tell the people who live there and the neighbours within earshot.</li>
+    <li>People are never saved as observations. By default a person in the picture is covered with a grey box.</li>
+    <li>Recordings stay complete on the owner's computer, voices included. In the data export and in a copy shared with friends, detected speech is silenced. Before a sound goes to iNaturalist the owner hears exactly what will be posted: detected speech is silenced, or in the Improved version voices are turned down as far as the owner sets.</li>
+    <li>These filters can miss, so anyone who hosts a node should still tell the people who live there and the neighbours within earshot.</li>
     <li>The models run on the owner's computer. A record leaves it only when the owner exports it or posts it to iNaturalist.</li>
     <li>This node stands in a private backyard in Kota city. Inside a protected area a device like it needs written permission from the Forest Department.</li>
     <li>This page gives the place only as Kota, Rajasthan, and the posts on iNaturalist carry an obscured location.</li>

@@ -1030,9 +1030,11 @@
   margin: 0 0 12px;
 }
 
+/* Five mugs to a row, two on a narrow screen. A row that is not full stands in the middle. */
 .falcon-mugs {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   margin: 0;
   padding: 0;
@@ -1041,6 +1043,7 @@
 
 /* The name takes the free row, so the mugs of one row stand level when a long name wraps. */
 .falcon-mug {
+  flex: 0 1 calc((100% - 48px) / 5);
   display: grid;
   grid-template-rows: 1fr auto;
   justify-items: center;
@@ -1177,9 +1180,12 @@
     clip-path: polygon(40% 0, 60% 0, 60% calc(100% - 9px), 100% calc(100% - 9px), 50% 100%, 0 calc(100% - 9px), 40% calc(100% - 9px));
   }
 
-  .falcon-tally,
-  .falcon-mugs {
+  .falcon-tally {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .falcon-mug {
+    flex-basis: calc((100% - 12px) / 2);
   }
 }
 
@@ -1518,6 +1524,20 @@
 
 .falcon-plan__group h3 {
   margin: 0 0 8px;
+}
+
+/* The update: four short blocks in the cards of the roadmap. */
+.falcon-news .falcon-plan__group {
+  --state: var(--water-deep);
+}
+
+.falcon-news h3 {
+  font-size: 1.12rem;
+}
+
+/* The parts that Build 2 changed stand above the list of models. */
+.falcon-parts--changed {
+  margin-bottom: clamp(18px, 2.4vw, 26px);
 }
 
 .falcon-ask .falcon-list {
