@@ -5,8 +5,8 @@ description: "FALCON is an open-source prototype that watches one garden water b
 keywords: "FALCON field node, open source wildlife monitoring, camera trap with sound and weather, Raspberry Pi wildlife camera, MegaDetector, BioCLIP, BirdNET, Camtrap DP, backyard wildlife Kota, Vinay Chittora"
 og_title: "FALCON Field Node: an open-source wildlife sensor prototype"
 og_description: "A box on a post that watches one water bowl with a camera, a microphone and weather sensors. Built at home in Kota, open source, and honest about what it cannot do yet."
-og_image: "https://mhtr.in/assets/imgs/falcon/falcon-node-social.jpg?v=20261124a"
-og_image_alt: "3D drawing of the FALCON field node: an upright grey box on a post, with the FALCON mark on its lid, a black camera hood and a copper rain plate."
+og_image: "https://mhtr.in/assets/imgs/falcon/falcon-node-social.jpg?v=20261214a"
+og_image_alt: "3D drawing of the FALCON field node: an upright grey box on a post, with the FALCON mark on its lid, a black hood with a copper rain plate, and a white camera under the box."
 og_image_width: 1200
 og_image_height: 630
 activeSection: projects
@@ -50,8 +50,8 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
     </div>
   </div>
   <figure class="falcon-hero__figure">
-    <img src="{{ img }}/falcon-node-hero-1000.webp?v={{ v }}" srcset="{{ img }}/falcon-node-hero-600.webp?v={{ v }} 600w, {{ img }}/falcon-node-hero-1000.webp?v={{ v }} 1000w" sizes="(max-width: 900px) 92vw, 420px" width="1000" height="1250" alt="3D drawing of the FALCON node: an upright grey junction box on a post with the FALCON mark on its lid, a black camera hood low on the lid and a copper rain plate on the hood." fetchpriority="high" decoding="async">
-    <figcaption>Build 1, which stood in the yard until 10 December 2026. A simplified 3D drawing, not a photograph.</figcaption>
+    <img src="{{ img }}/falcon-node-hero-1000.webp?v={{ v }}" srcset="{{ img }}/falcon-node-hero-600.webp?v={{ v }} 600w, {{ img }}/falcon-node-hero-1000.webp?v={{ v }} 1000w" sizes="(max-width: 900px) 92vw, 420px" width="1000" height="1250" alt="3D drawing of the FALCON node: an upright grey box on a post, a black hood with a copper rain plate low on its lid, and a white camera on a bracket under the box." fetchpriority="high" decoding="async">
+    <figcaption>Build 2, in the yard since 10 December 2026. A simplified 3D drawing, not a photograph.</figcaption>
   </figure>
 </section>
 
@@ -370,10 +370,9 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
     <p class="eyebrow">The node, part by part</p>
     <h2 id="node-title">A junction box, a hood and one cable</h2>
     <p>
-      Five views of Build 1, built from 27 October to 10 November 2026, with its parts numbered. It is a
-      simplified drawing made from photographs of the real node, not a CAD file, and positions inside the box
-      are approximate. Build 2 is not drawn yet: it keeps the same computer, weather sensor and rain plate,
-      with the new camera and microphone.
+      Five views of Build 2, in the yard since 10 December 2026, with its parts numbered. It is a simplified
+      drawing, not a CAD file, and positions inside the box are approximate. Build 1, built from 27 October to
+      10 November 2026, had a USB webcam under the hood and its microphones inside the box.
     </p>
   </div>
 
@@ -424,7 +423,7 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
   </div>
   <div class="falcon-two falcon-two--even">
     <div>
-      <h3>Parts of Build 1</h3>
+      <h3>Parts of Build 2</h3>
       <dl class="falcon-licences falcon-parts">
         {% for row in f.hardware %}
         <div><dt>{{ row.part }}</dt><dd>{{ row.short }}</dd></div>
@@ -432,9 +431,9 @@ modifiedTime: "2026-12-14T00:00:00+05:30"
       </dl>
     </div>
     <div>
-      <h3>Changed in Build 2</h3>
+      <h3>What Build 1 had</h3>
       <dl class="falcon-licences falcon-parts falcon-parts--changed">
-        {% for row in f.hardware2 %}
+        {% for row in f.hardwareBuild1 %}
         <div><dt>{{ row.part }}</dt><dd>{{ row.short }}</dd></div>
         {% endfor %}
       </dl>

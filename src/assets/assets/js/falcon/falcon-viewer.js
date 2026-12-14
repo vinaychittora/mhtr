@@ -186,7 +186,10 @@
       model.lidAsm.visible = shown;
       model.faders.forEach(function (m) { m.transparent = v < 0.996; m.opacity = v; });
     }
-    function setMode(mode) { model.scenery.visible = mode === 'place'; model.pad.visible = mode !== 'place'; }
+    function setMode(mode) {
+      model.scenery.visible = mode === 'place'; model.pad.visible = mode !== 'place';
+      if (model.camera) model.camera.visible = mode !== 'hood';     // the view under the hood leaves out the camera below it
+    }
 
     // Each number stands at a point in space beside the model: the spot that falls on its designed place
     // in the starting view, at the same depth as the part it names. Turning the model carries it along.

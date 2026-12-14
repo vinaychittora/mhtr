@@ -1,5 +1,5 @@
 {
-  "assetVersion": "20261124a",
+  "assetVersion": "20261214a",
   "repoUrl": "https://github.com/vinaychittora/FALCON",
   "supportUrl": "https://buymeacoffee.com/caneandcamera",
   "pricesChecked": "14 November 2026",
@@ -22,69 +22,67 @@
     {
       "id": "outside",
       "tab": "Outside",
-      "title": "Outside: an upright box on a post",
-      "intro": "A simplified drawing of Build 1. Every part is where it sits on the real node, and the mounting and the cable runs are drawn tidily.",
-      "alt": "3D drawing of the FALCON node: an upright grey box with the FALCON mark on its lid, fixed to a post, a black camera hood low on the lid and a rain plate on top of the hood.",
+      "title": "Outside: an upright box on a post, with the camera under it",
+      "intro": "A simplified drawing of Build 2, in the yard since 10 December 2026. The parts are where they sit on the real node, and the mounting and the cable runs are drawn tidily.",
+      "alt": "3D drawing of the FALCON node: an upright grey box on a post, a black hood with a rain plate low on its lid, and a white camera on a bracket under the box.",
       "callouts": [
         { "id": "box", "name": "Junction box", "text": "An ABS junction box, 195 × 115 × 75 mm, standing upright with its lid towards the bowl. It was sold as IP65. With holes drilled in it, it is no longer sealed to that standard." },
-        { "id": "mount", "name": "Post mount", "text": "The box is fixed to a thin post, about 15 cm above the ground." },
+        { "id": "mount", "name": "Post mount", "text": "The box is fixed to a thin post." },
         { "id": "rain", "name": "Rain plate", "text": "On top of the hood, leaning back against the lid, copper side up." },
-        { "id": "hood", "name": "Camera hood", "text": "A black hood low on the lid keeps sun and rain off the camera." },
+        { "id": "hood", "name": "Hood", "text": "The black hood that sheltered Build 1's camera now keeps sun and rain off the microphone and the weather sensor." },
+        { "id": "camera", "name": "Camera", "text": "An 8-megapixel network camera on its own bracket, screwed under the box and turned to look straight ahead and slightly down at the bowl." },
         { "id": "cable", "name": "One cable", "text": "A single Ethernet cable runs to the house. It carries power and data, so the yard needs no socket." }
       ]
     },
     {
-      "id": "camera",
-      "tab": "Camera head",
-      "title": "The camera head: lens, lights and weather sensor",
-      "intro": "Looking up under the hood from the side of the bowl.",
-      "alt": "3D drawing looking up under the black hood: a camera lens with six infrared LEDs in a foam frame, a blue weather sensor below it and the copper rain plate above.",
+      "id": "hood",
+      "tab": "Hood",
+      "title": "Under the hood: the microphone and the weather sensor",
+      "intro": "Looking up under the hood from the side of the bowl, with the camera below it left out. The microphone sits where Build 1's camera was.",
+      "alt": "3D drawing looking up under the black hood: a small clip-on microphone in a foam windscreen, a blue weather sensor below it and the copper rain plate above.",
       "callouts": [
         { "id": "rain", "name": "Rain plate", "text": "A bare copper comb. Water bridging its fingers reads as wet. It tells rain or dew from dry, not how much rain fell." },
         { "id": "hood", "name": "Hood", "text": "A black half-round hood on the lid." },
-        { "id": "lens", "name": "Camera", "text": "A 1080p USB camera with a fixed-focus M12 lens, tilted slightly down." },
-        { "id": "leds", "name": "Infrared LEDs", "text": "Six 850 nm LEDs light the scene at night. They reach about one metre, which is the limit of this rig's night vision." },
-        { "id": "light", "name": "Light sensor", "text": "Tells the camera when to switch between day and night. In the shade of the hood it sometimes gets this wrong." },
-        { "id": "foam", "name": "Foam frame", "text": "Blocks of foam hold the camera board in place." },
-        { "id": "weather", "name": "Weather sensor", "text": "A BME280 board for temperature, humidity and air pressure, set into the frame just below the camera, in the shade." }
+        { "id": "mic", "name": "Microphone", "text": "A USB clip-on microphone in a foam windscreen. It records at 48 kHz, and its lead runs to the Raspberry Pi in the box." },
+        { "id": "weather", "name": "Weather sensor", "text": "A BME280 board for temperature, humidity and air pressure, just below the microphone, in the shade." }
       ]
     },
     {
       "id": "under",
       "tab": "Underneath",
-      "title": "Underneath: every cable enters from below",
-      "intro": "Looking up at the bottom of the box. Every opening is on the underside, where rain is least likely to get in.",
-      "alt": "3D drawing of the underside of the box: one large hole where all the cables enter and nine small holes for sound.",
+      "title": "Underneath: the camera's bracket and the cable hole",
+      "intro": "Looking up at the bottom of the box from behind. Every opening is on the underside, where rain is least likely to get in.",
+      "alt": "3D drawing of the underside of the box from behind: the round base of the camera's bracket with the camera hanging below it, and one large hole where the cables enter.",
       "callouts": [
-        { "id": "hole", "name": "Cable hole", "text": "One hole of about 25 mm takes all four leads: Ethernet, camera USB, rain plate and weather sensor." },
-        { "id": "leads", "name": "Leads from the camera head", "text": "The camera's USB cable, the weather sensor's lead and the rain plate's lead run down the lid and go in here." },
-        { "id": "sound", "name": "Sound holes", "text": "Nine 2 mm holes let sound reach the microphones inside, and let some air through." },
+        { "id": "hole", "name": "Cable hole", "text": "One hole of about 25 mm takes four leads: Ethernet, the microphone's USB lead, the rain plate and the weather sensor." },
+        { "id": "leads", "name": "Leads from the hood", "text": "The microphone's USB lead, the weather sensor's lead and the rain plate's lead run down the lid and go in here." },
+        { "id": "base", "name": "Camera bracket", "text": "Its round base is screwed on where Build 1 had its sound holes. The camera's lead goes into the box under it." },
         { "id": "cable", "name": "Ethernet to the house", "text": "Power over Ethernet from an injector indoors." }
       ]
     },
     {
       "id": "inside",
       "tab": "Inside",
-      "title": "Inside: four things",
-      "intro": "The box with its lid and camera head taken away. Only four parts live inside. Everything else is outside.",
-      "alt": "3D drawing of the open box: a Raspberry Pi under a blue audio board on the right, a black PoE splitter on the left and a small rain-sensor board at the top.",
+      "title": "Inside: five things",
+      "intro": "The box with its lid, hood and camera taken away. Five parts live inside. Everything else is outside.",
+      "alt": "3D drawing of the open box: a Raspberry Pi under a blue audio board on the right, a white PoE extender and a black PoE splitter on the left, and a rain-sensor board at the top.",
       "callouts": [
         { "id": "chip", "name": "Rain-sensor board", "text": "The small comparator board that belongs to the rain plate outside. It turns the plate's resistance into a wet or dry signal for the Pi." },
-        { "id": "splitter", "name": "PoE splitter", "text": "Takes the power off the incoming Ethernet cable and feeds the Pi over USB-C. The data goes on to the Pi through a short network lead." },
-        { "id": "hat", "name": "Audio HAT", "text": "A Waveshare DA7212 sound card stacked on the Pi, with two small microphones on the board. They hear the yard through the holes underneath." },
-        { "id": "pi", "name": "Raspberry Pi 4", "text": "Mostly hidden under the audio board, mounted with its sockets pointing down. It captures and streams. It runs no AI." },
-        { "id": "hole", "name": "Cable hole", "text": "All four leads come up through it." },
-        { "id": "sound", "name": "Sound holes", "text": "The nine small holes, seen from inside." }
+        { "id": "extender", "name": "PoE extender", "text": "Takes the one cable from the house and passes power and data on through two sockets: one to the camera, one to the PoE splitter." },
+        { "id": "splitter", "name": "PoE splitter", "text": "Takes the power off its network lead and feeds the Pi over USB-C. The data goes on to the Pi through a short network lead." },
+        { "id": "hat", "name": "Audio HAT", "text": "The Waveshare sound card of Build 1 is still on the Pi. If the USB microphone stops, the node switches to the card's microphones by itself." },
+        { "id": "pi", "name": "Raspberry Pi 4", "text": "Mostly hidden under the audio board, mounted with its sockets pointing down. It streams the sound and the sensor readings and runs no AI. The camera's picture goes to the computer indoors without it." },
+        { "id": "hole", "name": "Cable hole", "text": "The cable from the house and the three leads from the hood come up through it." }
       ]
     },
     {
       "id": "place",
       "tab": "In place",
-      "title": "In place: one metre from a water bowl",
-      "intro": "The node watches one spot. The bowl is about half a metre across and about one metre away, which is as far as the infrared light reaches.",
-      "alt": "3D drawing of the node on its post facing a round water bowl about one metre away, with a dashed line from the camera to the bowl.",
+      "title": "In place: about two metres from a water bowl",
+      "intro": "The node watches one spot. The camera is almost two metres from the bowl, about as close as its lens can focus, and about 30 cm above the ground.",
+      "alt": "3D drawing of the node on its post facing a round water bowl about two metres away, with a dashed line from the camera under the box to the bowl.",
       "callouts": [
-        { "id": "node", "name": "The node", "text": "On its post, with the bottom of the box about 15 cm above the ground." },
+        { "id": "node", "name": "The node", "text": "On its post, with the camera under the box." },
         { "id": "sight", "name": "Where the camera looks", "text": "The dashed line and the shaded fan are a sketch. They are not a measured field of view." },
         { "id": "bowl", "name": "Water bowl", "text": "A shallow bowl with pebbles in it. Animals come back to water again and again, which is why the node watches it." },
         { "id": "cable", "name": "Cable to the house", "text": "Ethernet to the injector and the computer indoors." }
@@ -92,19 +90,18 @@
     }
   ],
   "hardware": [
-    { "part": "Computer in the box", "what": "Raspberry Pi 4 Model B, 1 GB, Raspberry Pi OS Lite (64-bit)", "job": "Captures video, sound and sensor readings and streams them. Runs no AI.", "short": "Raspberry Pi 4. Captures and streams, runs no AI." },
-    { "part": "Camera", "what": "Arducam 1080p day and night USB camera: OV2710 sensor, fixed-focus M12 lens, six 850 nm infrared LEDs, automatic infrared filter", "job": "Watches the bowl at 1920 × 1080 and up to 15 frames a second.", "short": "Arducam 1080p USB camera with infrared LEDs." },
-    { "part": "Microphones", "what": "Waveshare DA7212 Audio HAT (B), two microphones on the board, one channel used", "job": "Continuous sound at 48 kHz for bird calls, through small holes under the box.", "short": "Waveshare DA7212 audio board." },
-    { "part": "Weather", "what": "Waveshare BME280 board", "job": "Temperature, humidity and air pressure every 30 seconds.", "short": "BME280: temperature, humidity, air pressure." },
+    { "part": "Computer in the box", "what": "Raspberry Pi 4 Model B, 1 GB, Raspberry Pi OS Lite (64-bit)", "job": "Streams the sound and the sensor readings. Runs no AI.", "short": "Raspberry Pi 4. Streams sound and sensor readings, runs no AI." },
+    { "part": "Camera", "what": "CP Plus 8-megapixel network camera: 4K, 3.6 mm lens, IP67, its own infrared light, powered over Ethernet", "job": "Sends its picture straight to the computer indoors.", "short": "CP Plus 8-megapixel network camera: 4K, weatherproof, with its own infrared light. Its picture goes straight to the computer indoors." },
+    { "part": "Microphone", "what": "USB clip-on microphone in a foam windscreen, under the hood", "job": "Continuous sound at 48 kHz for bird calls.", "short": "A USB clip-on microphone under the hood, 48 kHz. The audio board on the Pi stays as a fallback." },
+    { "part": "Weather", "what": "Waveshare BME280 board", "job": "Temperature, humidity and air pressure every 30 seconds.", "short": "BME280 under the hood: temperature, humidity, air pressure." },
     { "part": "Rain", "what": "Resistive rain plate with an LM393 comparator board", "job": "Wet or dry, read twice a second. After a wet reading the node keeps saying raining for 10 minutes.", "short": "A resistive plate that reads wet or dry." },
-    { "part": "Power and network", "what": "PoE+ injector indoors (30 W), PoE splitter in the box", "job": "One Ethernet cable brings power and data.", "short": "One Ethernet cable with PoE." },
-    { "part": "Enclosure", "what": "ABS junction box, 195 × 115 × 75 mm, with a hand-made camera mount", "job": "Holds the Pi, the splitter and the rain board. This hand-made shell is the part to replace first.", "short": "ABS junction box, drilled by hand." },
+    { "part": "Power and network", "what": "PoE+ injector indoors (30 W); a PoE extender and a PoE splitter in the box", "job": "One Ethernet cable brings power and data for the camera and the Pi.", "short": "One Ethernet cable with PoE. In the box a PoE extender feeds the camera and the splitter for the Pi." },
+    { "part": "Enclosure", "what": "ABS junction box, 195 × 115 × 75 mm, with a hand-made hood", "job": "Holds the Pi, the extender, the splitter and the rain board. The camera's bracket is screwed underneath. This hand-made shell is the part to replace first.", "short": "The same ABS junction box, drilled by hand. The camera's bracket is screwed underneath." },
     { "part": "Indoor computer", "what": "Windows PC with an NVIDIA RTX 3060 Ti, FALCON running in WSL2 (Ubuntu)", "job": "Runs every model, stores the records and serves the dashboard.", "short": "PC with an NVIDIA RTX 3060 Ti. Runs every model." }
   ],
-  "hardware2": [
-    { "part": "Camera", "short": "CP Plus 8-megapixel network camera: 4K, weatherproof, with its own infrared light." },
-    { "part": "Microphone", "short": "A USB clip-on microphone on the Raspberry Pi. The audio board stays as a fallback." },
-    { "part": "Power and network", "short": "Still one Ethernet cable. A PoE extender at the node feeds the camera and the Raspberry Pi." }
+  "hardwareBuild1": [
+    { "part": "Camera", "short": "Arducam 1080p USB camera with six infrared LEDs, under the hood. Its light reached about one metre." },
+    { "part": "Microphones", "short": "The two on the Waveshare audio board, inside the box, hearing through nine small holes underneath." }
   ],
   "roadmap": [
     { "state": "Done", "name": "Build 1: the backyard prototype", "text": "Camera, sound and weather on one node, visit rules, clips, a clean-up filter for night sound, weather history and a Camtrap DP export. The first release is tagged v1.0 in the repository.", "short": "" },
